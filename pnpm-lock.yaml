@@ -25,7 +25,7 @@ importers:
         version: 1.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@hookform/resolvers':
         specifier: ^3.9.0
-        version: 3.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))
+        version: 3.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))
       '@project-bd-client/auth':
         specifier: workspace:*
         version: link:../../packages/auth
@@ -55,7 +55,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-hook-form:
         specifier: ^7.52.2
-        version: 7.91.0(@types/react@18.3.32)(react@18.3.1)
+        version: 7.93.0(@types/react@18.3.32)(react@18.3.1)
       zod:
         specifier: ^3.23.8
         version: 3.25.76
@@ -158,10 +158,10 @@ importers:
         version: 0.5.15
       '@hookform/lenses':
         specifier: ^0.10.0
-        version: 0.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
+        version: 0.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
       '@hookform/resolvers':
         specifier: ^3.9.0
-        version: 3.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))
+        version: 3.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))
       '@project-bd-client/auth':
         specifier: workspace:*
         version: link:../../packages/auth
@@ -242,7 +242,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-hook-form:
         specifier: ^7.52.2
-        version: 7.91.0(@types/react@18.3.32)(react@18.3.1)
+        version: 7.93.0(@types/react@18.3.32)(react@18.3.1)
       validator:
         specifier: ^13.12.0
         version: 13.15.35
@@ -575,10 +575,10 @@ importers:
         version: 1.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@hookform/lenses':
         specifier: ^0.9.0 || ^0.10.0
-        version: 0.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
+        version: 0.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
       '@hookform/resolvers':
         specifier: ^3.9.0
-        version: 3.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))
+        version: 3.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))
       '@radix-ui/react-icons':
         specifier: ^1.3.0
         version: 1.3.2(react@18.3.1)
@@ -623,7 +623,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-hook-form:
         specifier: ^7.52.2
-        version: 7.91.0(@types/react@18.3.32)(react@18.3.1)
+        version: 7.93.0(@types/react@18.3.32)(react@18.3.1)
     devDependencies:
       '@project-bd-client/tsconfig':
         specifier: workspace:*
@@ -6622,8 +6622,8 @@ packages:
     peerDependencies:
       react: ^18.3.1
 
-  react-hook-form@7.91.0:
-    resolution: {integrity: sha512-5BEBUnCBwa28AFXYTYmOaB/+CSpJ/+CWVASHEvIGUzFdHyUiPHeRhG7r5hOZ8nZi0yP7pbHdFNXO/p31EKTJFQ==}
+  react-hook-form@7.93.0:
+    resolution: {integrity: sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
@@ -9019,14 +9019,14 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@hookform/lenses@0.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)':
+  '@hookform/lenses@0.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)':
     dependencies:
       react: 18.3.1
-      react-hook-form: 7.91.0(@types/react@18.3.32)(react@18.3.1)
+      react-hook-form: 7.93.0(@types/react@18.3.32)(react@18.3.1)
 
-  '@hookform/resolvers@3.10.0(react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1))':
+  '@hookform/resolvers@3.10.0(react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1))':
     dependencies:
-      react-hook-form: 7.91.0(@types/react@18.3.32)(react@18.3.1)
+      react-hook-form: 7.93.0(@types/react@18.3.32)(react@18.3.1)
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -14252,7 +14252,7 @@ snapshots:
       react: 18.3.1
       scheduler: 0.23.2
 
-  react-hook-form@7.91.0(@types/react@18.3.32)(react@18.3.1):
+  react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       react: 18.3.1
     optionalDependencies:
